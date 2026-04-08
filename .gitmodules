@@ -1,0 +1,6 @@
+[submodule "Sporttelep_frontend"]
+	path = Sporttelep_frontend
+	url = https://github.com/pasztorlaszlozoltan9/Sporttelep_frontend
+[submodule "Sporttelep_backend"]
+	path = Sporttelep_backend
+	url = https://github.com/pasztorlaszlozoltan9/Sporttelep_backend
